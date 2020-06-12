@@ -5,7 +5,7 @@ This project uses Mapbox vector tiles, which requires a Mapbox account and a Map
 
 ### Providing your access token in Flutter (recommended)
 
-The **recommended** way to provide your access token is in the `MapboxMap` constructor's `accessToken` parameter, which is available starting from the v0.8 release. Note that you should always use the same token throughout your entire app.
+The **recommended** way to provide your access token is through the `MapboxMap` constructor's `accessToken` parameter, which is available starting from the v0.8 release. Note that you should always use the same token throughout your entire app.
 
 ***
 
