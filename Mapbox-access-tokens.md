@@ -12,7 +12,7 @@ The **recommended** way to provide your access token is in the `MapboxMap` const
 
 ### Setting your access token through platform-specific files (old method)
 
-For earlier versions you need to set your access token through platform-specific files as described below. This will also continue to work as a fallback on v0.8. You should **not** set the access token through both the parameter and platform-specific files!
+For earlier versions you need to set your access token through platform-specific files as described below. This will also continue to work as a fallback on v0.8. You should **not** set the access token through both the constructor parameter and platform-specific files!
 
 #### Android
 
